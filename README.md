@@ -9,7 +9,7 @@
 <a href="https://github.com/elbrujo325">
   <img src="https://img.shields.io/badge/GitHub-elbrujo325-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/henry-paolo-alfaro-sotil-3b75a9338">
   <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
 
@@ -57,7 +57,7 @@ My goal is to work in **Data Analytics / Data Science**, using Python, statistic
 
 ### 📊 Data Science & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" height="48"/>
+<img src="https://skillicons.dev/icons?i=sklearn" height="48"/>
 
 <br>
 
@@ -99,7 +99,7 @@ My goal is to work in **Data Analytics / Data Science**, using Python, statistic
 
 > Can a weakly charged black-hole model produce a measurable difference in the observed shadow?
 
-My undergraduate thesis project combines **analytical physics, numerical modeling, real observational data and statistical validation**.
+My undergraduate thesis project combines **analytical physics, numerical modeling and public observational data**.
 
 ### 🔬 Method
 
@@ -114,32 +114,18 @@ Visibility model
        ↓
 EHT interferometric data
        ↓
-χ² statistical comparison
-       ↓
-Detectability analysis
+Bayesian inference (in progress)
 ```
 
 ### Key components
 
-- Exact Kerr–Newman photon-sphere formulation
+- Kerr–Newman photon-sphere formulation
 - Weak-charge parameterization
 - Thin-ring + Gaussian visibility model
-- χ² fitting of interferometric amplitudes
-- Sgr A* and M87* EHT datasets
-- Symbolic verification with SymPy
-- Automated tests with Pytest
-- Reproducible Python package structure
+- Code for Sgr A* and M87* EHT datasets
+- Unit tests and Python package structure
 
-### Results
-
-| Source | Model | δ | R_eff [μas] | χ²ν |
-|---|---:|---:|---:|---:|
-| Sgr A* | Schwarzschild | 0.000 | 26.14 | 123.28 |
-| Sgr A* | **Kerr–Newman** | **0.290** | **24.79** | **118.96** |
-| M87* | Schwarzschild | 0.000 | 21.00 | 67.21 |
-| M87* | Kerr–Newman | 0.100 | 20.64 | 77.95 |
-
-**Important:** the Sgr A* improvement does **not** constitute a high-significance detection of black-hole charge; the inferred shadow change is smaller than the dominant systematic uncertainty. The M87* comparison performs worse under the simplified model.
+> **Status:** work in progress. The inference pipeline is being debugged and validated, so no scientific results are reported yet.
 
 **Stack:** Python · NumPy · SciPy · SymPy · Astropy · ehtim · Matplotlib · Pytest
 
@@ -168,7 +154,7 @@ Trading Rules
  ↓
 Backtest
  ↓
-Chronological OOS Validation
+Chronological Hold-out Check
 ```
 
 ### What I implemented
@@ -185,6 +171,8 @@ Chronological OOS Validation
 
 **Stack:** Python · pandas · NumPy · scikit-learn
 
+> Work in progress: a fully untouched out-of-sample evaluation is still pending.
+>
 > Research/backtesting project. Results are historical simulations and are not presented as evidence of future performance.
 
 ---
@@ -259,7 +247,7 @@ Used to investigate simulation structure, turbulence and energy evolution in MHD
 # 💼 Experience
 
 ### Data Analyst — HSE Golden
-**Nov 2025 – Apr 2026**
+**Nov 2025 – May 2026**
 
 - Analyzed hourly financial time series and small-cap equity datasets.
 - Performed exploratory and statistical analysis.
@@ -268,7 +256,7 @@ Used to investigate simulation structure, turbulence and energy evolution in MHD
 - Built visualizations and analytical reports to support quantitative decision-making.
 
 ### Physics & Mathematics Teacher
-**Apr 2026 – Present**
+**Jun 2026 – Present**
 
 - Teach physics and mathematics through quantitative and problem-solving approaches.
 - Translate complex mathematical and physical concepts into structured explanations.
@@ -284,7 +272,7 @@ Used to investigate simulation structure, turbulence and energy evolution in MHD
 
 Research combining:
 
-**General Relativity · Perturbation Theory · Numerical Methods · Statistical Fitting · EHT Data**
+**General Relativity · Perturbation Theory · Numerical Methods · Bayesian Inference · EHT Data**
 
 ### Scientific Computing
 
@@ -292,13 +280,13 @@ Research combining:
 - Computational physics
 - Numerical differential equations
 - Scientific visualization
-- Reproducible computational experiments
+- Computational experiments
 
 ---
 
 # 📚 Education
 
-**B.Sc. Physics — Universidad Nacional Mayor de San Marcos**
+**B.Sc. Physics (final year) — Universidad Nacional Mayor de San Marcos**
 
 Faculty of Physical Sciences
 
@@ -346,5 +334,7 @@ Production-oriented Python
 **Open to Data Analyst and Junior Data Scientist opportunities.**
 
 📍 Lima, Peru · 🌎 Remote
+
+✉️ paolosotil97@gmail.com
 
 </div>
